@@ -1,0 +1,17 @@
+{
+ "name": "mmb_rfnet",
+ "group": "MM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.8038,
+ "chance": 0.6873,
+ "first10_loss": 0.64803,
+ "last10_loss": 0.09095,
+ "gpu_h": 0.007,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:30",
+ "notes": "RFNet (Ding et al. 2021) reduced: modality-specific encoders, region-aware fusion - per-location softmax weights over the present modalities from a 1x1 conv on each map - plus auxiliary heads on each present modality (weight 0.5, shared-weight regulariser); 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.831, 0.822, 0.758], reference [0.893, 0.714, 0.455]; seed 777"
+}
